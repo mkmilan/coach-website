@@ -1,6 +1,6 @@
 const SITE_URL = "https://milanendurancelab.com";
 const locales = ["en", "sr"];
-const routes = ["", "/resources", "/contact", "/privacy"];
+const routes = ["", "/resources", "/resources/threshold-training", "/contact", "/privacy"];
 
 export default function sitemap() {
   const now = new Date();

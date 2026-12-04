@@ -88,7 +88,7 @@ export const seoContent = {
     resources: {
       title: "Resources for Endurance Athletes",
       description:
-        "Practical sports science resources on threshold training, easy days, and fueling for runners, cyclists, and triathletes."
+        "Free endurance training resources, starting with a practical threshold training guide for recreational half-marathon and marathon runners."
     },
     contact: {
       title: "Contact and Book Intro Call",
@@ -115,7 +115,7 @@ export const seoContent = {
     resources: {
       title: "Resursi za sportiste izdržljivosti",
       description:
-        "Praktični sports science resursi o threshold treningu, easy danima i fueling-u za trkače, bicikliste i triatlonce."
+        "Besplatni resursi za sportove izdržljivosti, počevši od praktičnog vodiča za trening na laktatnom pragu za rekreativne polumaratonce i maratonce."
     },
     contact: {
       title: "Kontakt i uvodni poziv",

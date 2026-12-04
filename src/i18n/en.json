@@ -210,13 +210,13 @@
     "resourceInProgress": "Resource is in progress.",
     "items": [
       {
-        "title": "Threshold training: what it is and common mistakes",
+        "title": "Threshold training for half-marathon and marathon runners",
         "points": [
-          "How to understand the purpose of threshold sessions",
-          "The most common intensity and volume mistakes",
-          "Simple progression examples you can copy"
+          "Find a controlled threshold effort without a lab",
+          "Sample workouts and 3- or 4-day training weeks",
+          "Progress safely and understand the research"
         ],
-        "href": "https://example.com/resource-threshold"
+        "href": "/resources/threshold-training"
       },
       {
         "title": "Easy training: what easy should feel like",
@@ -359,5 +359,181 @@
     "error": "Something went wrong. Please try again.",
     "timeNote": "Takes about 1 minute.",
     "reassurance": "No commitment. The call is simply to see if we're a good fit."
+  },
+  "thresholdGuide": {
+    "title": "Threshold training for half-marathon and marathon runners",
+    "seoTitle": "Threshold Training for Half-Marathon & Marathon Runners",
+    "seoDescription": "Learn how to find threshold effort, choose workouts and fit threshold training into a 3- or 4-day running week, with practical examples and research.",
+    "intro": "Running three or four days a week? A well-controlled threshold session can help you develop sustainable speed without sacrificing your easy runs or your long run. Here is how to use it, how hard to run and when to back off.",
+    "takeawayTitle": "The main idea",
+    "takeaway": "Start with one controlled threshold session per week (or every 7–10 days if recovery is difficult). Keep most running easy, protect the long run and progress the time at threshold before chasing faster paces. If you are new to running, build a consistent easy-running base first.",
+    "sections": [
+      {
+        "title": "1. What is threshold training?",
+        "paragraphs": [
+          "There are two commonly discussed physiological thresholds. The first (LT1) marks the transition from lower-intensity exercise toward a higher metabolic demand. The second (LT2) is an estimate of the upper boundary of sustainable, heavy-intensity exercise. LT2, maximal lactate steady state (MLSS) and critical speed are related concepts, but they are not interchangeable. The result depends on the testing method [1].",
+          "In this guide, threshold training means controlled running close to, usually slightly below, your estimated upper threshold. Lactate is not simply a waste product: the body can use it as fuel. The aim is to accumulate time at a demanding but repeatable aerobic effort, not to produce as much lactate as possible.",
+          "For half-marathon and marathon runners, the goal is to support faster sustainable running. Race pace is a separate prescription: marathon pace is generally below upper-threshold effort, and half-marathon pace may approach it in faster runners. Neither race pace should automatically be used as your threshold pace."
+        ]
+      },
+      {
+        "title": "2. How hard should you run?",
+        "paragraphs": [
+          "Use more than one signal. Without laboratory testing, threshold pace is an estimate rather than a precise physiological measurement. Start conservatively and adjust for conditions."
+        ],
+        "items": [
+          {
+            "label": "Perceived effort (RPE):",
+            "body": "About 6–7 out of 10 during the work intervals. Breathing is deep and steady; short phrases are possible, but relaxed conversation is difficult. You should finish feeling that one more repetition would have been possible."
+          },
+          {
+            "label": "Pace:",
+            "body": "Recent race results can provide a starting point, not a rule. For example, a runner who recently raced 10 km in 50 minutes (5:00/km) could first try 4 × 5 minutes at about 5:15–5:25/km on a flat route. Adjust to the effort described above; this is an illustrative range, not a validated threshold calculation."
+          },
+          {
+            "label": "Heart rate:",
+            "body": "Use your individually tested threshold heart rate if available, together with pace and RPE. Heart rate responds with a delay and can drift upward in heat or fatigue. Do not accelerate just to reach a number in the first few minutes."
+          },
+          {
+            "label": "Lactate testing:",
+            "body": "An individualized test can refine the estimate. A fixed value such as 4 mmol/L or a fixed percentage of maximum heart rate does not identify everyone's upper threshold [1]."
+          }
+        ]
+      },
+      {
+        "title": "3. Three workouts to try",
+        "paragraphs": [
+          "For every session, run easily for 10–15 minutes before the intervals and 10 minutes afterward. Jog easily between repeats. Choose one workout based on your current experience."
+        ],
+        "items": [
+          {
+            "label": "Getting started — 4 × 5 minutes:",
+            "body": "20 minutes of controlled work, with 2 minutes of easy jogging between repetitions."
+          },
+          {
+            "label": "Building — 3 × 8 minutes:",
+            "body": "24 minutes of work, with 2 minutes of easy jogging between repetitions."
+          },
+          {
+            "label": "More experienced — 2 × 15 minutes:",
+            "body": "30 minutes of work, with 3 minutes of easy jogging between repetitions. Choose this workout once you can repeat shorter sessions comfortably."
+          }
+        ]
+      },
+      {
+        "title": "4. Fit threshold into a three- or four-day week",
+        "paragraphs": [
+          "These are example weeks for runners who already tolerate the stated easy-running durations. They are not complete race plans or peak marathon weeks. All durations include warm-up, recovery and cool-down where applicable. Move sessions around your life while leaving easy or rest days between demanding runs."
+        ],
+        "groups": [
+          {
+            "title": "Three days — example for a half-marathon build",
+            "items": [
+              {
+                "label": "Tuesday:",
+                "body": "Threshold: 15 min easy + 4 × 5 min with 2 min easy jog between + 10 min easy (51 min total)."
+              },
+              {
+                "label": "Thursday:",
+                "body": "35–45 min easy, conversational running."
+              },
+              {
+                "label": "Sunday:",
+                "body": "70–90 min easy long run, if already accustomed to it."
+              }
+            ],
+            "note": "Example total: 156–186 min, including 20 min of threshold work (about 11–13% of running time)."
+          },
+          {
+            "title": "Four days — example for a marathon build",
+            "items": [
+              {
+                "label": "Tuesday:",
+                "body": "Threshold: 15 min easy + 3 × 8 min with 2 min easy jog between + 10 min easy (53 min total)."
+              },
+              {
+                "label": "Thursday:",
+                "body": "40 min easy."
+              },
+              {
+                "label": "Friday:",
+                "body": "25–35 min easy."
+              },
+              {
+                "label": "Sunday:",
+                "body": "90–120 min easy long run, only if this duration is already well tolerated."
+              }
+            ],
+            "note": "Example total: 208–248 min, including 24 min of threshold work (about 10–12% of running time)."
+          }
+        ],
+        "closing": "Either pattern can be adapted to either race distance. Marathon preparation also needs progressively developed long-run endurance, race-specific pace practice and fueling. If a long run includes substantial race-pace work or is especially demanding, shorten, replace or skip the week's threshold session instead of stacking hard days."
+      },
+      {
+        "title": "5. Progress without overdoing it",
+        "paragraphs": [
+          "Keep the effort at 6–7/10 and jog easily for 2 minutes between repeats. Choose five-minute repeats if the breaks help you keep an even pace. Start with 4 × 5 minutes (20 minutes of work). Add one repeat at a time: 5 × 5 (25), 6 × 5 (30), 7 × 5 (35) and, if useful, 8 × 5 (40).",
+          "If you can hold the same effort through longer repeats, keep four repeats and extend each one: 4 × 5 (20 minutes), 4 × 6 (24), 4 × 7 (28), 4 × 8 (32), 4 × 9 (36) and optionally 4 × 10 (40). A shorter session can be enough throughout your build.",
+          "Move on when you finish with one repeat in reserve, recover as usual and have room in the week. Repeat the session if the long run or weekly mileage is growing. If fatigue lingers or easy runs feel harder, drop a repeat or run easy.",
+          "Increase only one major training stress at a time: threshold duration, long-run duration or overall volume. Reassess how you feel the next day and whether your next easy run still feels easy. The example is a coaching starting point, not a protocol proven optimal by a trial."
+        ]
+      },
+      {
+        "title": "6. Common mistakes",
+        "items": [
+          {
+            "label": "Racing the intervals:",
+            "body": "If your pace drops substantially or effort rises toward 9–10/10, slow down or finish early. The last interval should not be a time trial."
+          },
+          {
+            "label": "Making every run moderately hard:",
+            "body": "Easy runs should allow conversation. One demanding session does not mean the rest of the week needs to be demanding too."
+          },
+          {
+            "label": "Copying elite training:",
+            "body": "Double-threshold days and large interval volumes are not a sensible starting point for most runners on three or four days per week."
+          },
+          {
+            "label": "Ignoring recovery:",
+            "body": "When sleep, work stress, heat or soreness make the planned pace unusually hard, reduce the effort or switch to easy running. Stop if pain changes your gait or you experience chest pain, dizziness or unusual breathlessness; seek medical advice as appropriate."
+          }
+        ]
+      },
+      {
+        "title": "7. What the research actually tells us",
+        "paragraphs": [
+          "The evidence supports balancing demanding work with lower-intensity running, but it does not prescribe one universal weekly threshold dose. A small randomized trial in recreational runners found that both a more polarized approach and an approach with more training between the two thresholds improved 10 km performance; the overall difference between groups was not statistically significant [2].",
+          "A 2025 network meta-analysis of 13 studies reported no clear overall advantage of polarized over pyramidal training for VO₂max or time-trial performance. Responses may vary with training status [3]. In 2026, an observational study of 48 recreational half-marathon and marathon runners found that most training was low intensity and that moderate-intensity volume was associated with performance. It cannot establish that increasing that volume causes faster race times [4].",
+          "My practical recommendation is therefore to keep most running easy, include a manageable amount of threshold work when recovered and adjust according to the athlete's response. The example sessions, paces and progression in this guide are coaching applications of the evidence, not guaranteed prescriptions."
+        ]
+      }
+    ],
+    "referencesTitle": "Research references",
+    "references": [
+      {
+        "label": "Jamnick et al. (2020). An Examination and Critique of Current Methods to Determine Exercise Intensity.",
+        "journal": "Sports Medicine, 50, 1729–1756. DOI: 10.1007/s40279-020-01322-8.",
+        "url": "https://doi.org/10.1007/s40279-020-01322-8"
+      },
+      {
+        "label": "Muñoz et al. (2014). Does polarized training improve performance in recreational runners?",
+        "journal": "International Journal of Sports Physiology and Performance, 9, 265–272. DOI: 10.1123/ijspp.2012-0350.",
+        "url": "https://doi.org/10.1123/ijspp.2012-0350"
+      },
+      {
+        "label": "Rosenblat et al. (2025). Which Training Intensity Distribution Intervention will Produce the Greatest Improvements in Maximal Oxygen Uptake and Time-Trial Performance in Endurance Athletes? A Systematic Review and Network Meta-analysis of Individual Participant Data.",
+        "journal": "Sports Medicine, 55, 655–673. DOI: 10.1007/s40279-024-02149-3.",
+        "url": "https://doi.org/10.1007/s40279-024-02149-3"
+      },
+      {
+        "label": "Bonato et al. (2026). Training Intensity Distribution, Load Management, and Performance in Recreational Long-Distance Runners.",
+        "journal": "International Journal of Sports Physiology and Performance, 21, 783–791. DOI: 10.1123/ijspp.2025-0348.",
+        "url": "https://doi.org/10.1123/ijspp.2025-0348"
+      }
+    ],
+    "ctaTitle": "Not sure how threshold fits into your week?",
+    "ctaBody": "If you are preparing for a half-marathon or marathon, we can discuss your current running, goals and available training days and see whether individualized coaching is a good fit. The 30-minute intro call is free and without commitment.",
+    "ctaLabel": "Book a free intro call",
+    "backLabel": "Back to free resources"
   }
 }
