@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getDictionary } from "@/i18n/t";
 import { buildPageMetadata, seoContent } from "@/seo/metadata";
 import ResourceLink from "@/components/ResourceLink";
@@ -15,7 +16,8 @@ export function generateMetadata({ params }) {
 }
 
 export default function ResourcesPage({ params }) {
-  const dict = getDictionary(params.locale);
+  const locale = params.locale === "sr" ? "sr" : "en";
+  const dict = getDictionary(locale);
 
   return (
     <section className="section resources-page">
@@ -31,7 +33,11 @@ export default function ResourcesPage({ params }) {
                   <li key={point}>{point}</li>
                 ))}
               </ul>
-              <ResourceLink label={dict.resources.openResource} tooltip={dict.resources.resourceInProgress} />
+              {item.href.startsWith("/") ? (
+                <Link className="inline-link" href={`/${locale}${item.href}`}>{dict.resources.openResource}</Link>
+              ) : (
+                <ResourceLink label={dict.resources.openResource} tooltip={dict.resources.resourceInProgress} />
+              )}
             </article>
           ))}
         </div>
