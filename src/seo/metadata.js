@@ -115,7 +115,7 @@ export const seoContent = {
     resources: {
       title: "Resursi za sportiste izdržljivosti",
       description:
-        "Besplatni resursi za sportove izdržljivosti, počevši od praktičnog vodiča za trening na pragu za rekreativne polumaratonce i maratonce."
+        "Besplatni resursi za sportove izdržljivosti, počevši od praktičnog vodiča za trening na laktatnom pragu za rekreativne polumaratonce i maratonce."
     },
     contact: {
       title: "Kontakt i uvodni poziv",

@@ -266,7 +266,7 @@
           },
           {
             "label": "Pace:",
-            "body": "Recent race results can provide a starting point, not a rule. For example, a runner who recently raced 10 km in 50 minutes (5:00/km) could first try 3 × 6 minutes at about 5:15–5:25/km on a flat route. Adjust to the effort described above; this is an illustrative range, not a validated threshold calculation."
+            "body": "Recent race results can provide a starting point, not a rule. For example, a runner who recently raced 10 km in 50 minutes (5:00/km) could first try 4 × 5 minutes at about 5:15–5:25/km on a flat route. Adjust to the effort described above; this is an illustrative range, not a validated threshold calculation."
           },
           {
             "label": "Heart rate:",
@@ -285,8 +285,8 @@
         ],
         "items": [
           {
-            "label": "Getting started — 3 × 6 minutes:",
-            "body": "18 minutes of controlled work, with 2 minutes of easy jogging between repetitions."
+            "label": "Getting started — 4 × 5 minutes:",
+            "body": "20 minutes of controlled work, with 2 minutes of easy jogging between repetitions."
           },
           {
             "label": "Building — 3 × 8 minutes:",
@@ -309,7 +309,7 @@
             "items": [
               {
                 "label": "Tuesday:",
-                "body": "Threshold: 15 min easy + 3 × 6 min with 2 min easy jog between + 10 min easy (47 min total)."
+                "body": "Threshold: 15 min easy + 4 × 5 min with 2 min easy jog between + 10 min easy (51 min total)."
               },
               {
                 "label": "Thursday:",
@@ -320,7 +320,7 @@
                 "body": "70–90 min easy long run, if already accustomed to it."
               }
             ],
-            "note": "Example total: 152–182 min, including 18 min of threshold work (about 10–12% of running time)."
+            "note": "Example total: 156–186 min, including 20 min of threshold work (about 11–13% of running time)."
           },
           {
             "title": "Four days — example for a marathon build",
@@ -350,7 +350,9 @@
       {
         "title": "5. Progress without overdoing it",
         "paragraphs": [
-          "A practical four-week example is 3 × 6 min (18 min), 3 × 7 min (21 min), 3 × 8 min (24 min), then a lighter week of 2 × 6 min (12 min) or easy running. Use 2 minutes of easy jogging between repetitions and the same controlled effort. Repeat a week rather than progressing if recovery is poor.",
+          "Keep the effort at 6–7/10 and jog easily for 2 minutes between repeats. Choose five-minute repeats if the breaks help you keep an even pace. Start with 4 × 5 minutes (20 minutes of work). Add one repeat at a time: 5 × 5 (25), 6 × 5 (30), 7 × 5 (35) and, if useful, 8 × 5 (40).",
+          "If you can hold the same effort through longer repeats, keep four repeats and extend each one: 4 × 5 (20 minutes), 4 × 6 (24), 4 × 7 (28), 4 × 8 (32), 4 × 9 (36) and optionally 4 × 10 (40). A shorter session can be enough throughout your build.",
+          "Move on when you finish with one repeat in reserve, recover as usual and have room in the week. Repeat the session if the long run or weekly mileage is growing. If fatigue lingers or easy runs feel harder, drop a repeat or run easy.",
           "Increase only one major training stress at a time: threshold duration, long-run duration or overall volume. Reassess how you feel the next day and whether your next easy run still feels easy. The example is a coaching starting point, not a protocol proven optimal by a trial."
         ]
       },
