@@ -11,7 +11,7 @@ export default function SiteFooter({ locale, dict }) {
 			<div className="container site-footer__inner">
 				<div className="site-footer__links">
 					<Link href={localeHref(locale, "")}>{dict.common.home}</Link>
-					{/* <Link href={localeHref(locale, "resources")}>{dict.common.resources}</Link> */}
+					<Link href={localeHref(locale, "resources")}>{dict.common.resources}</Link>
 					<Link href={localeHref(locale, "contact")}>{dict.common.contact}</Link>
 					<Link href={localeHref(locale, "privacy")}>{dict.common.privacy}</Link>
 				</div>

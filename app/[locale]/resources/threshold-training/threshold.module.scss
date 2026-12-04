@@ -1,0 +1,70 @@
+.guide {
+  .header {
+    margin-bottom: 2rem;
+
+    > a {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 5vw, 3rem);
+      letter-spacing: -0.025em;
+    }
+  }
+
+  h2 {
+    font-size: clamp(1.3rem, 3vw, 1.65rem);
+  }
+
+  h3 {
+    font-size: 1.1rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.takeaway {
+  margin-bottom: 2rem;
+}
+
+.sections {
+  display: grid;
+  gap: 2rem;
+}
+
+.list,
+.references {
+  padding-inline-start: 1.35rem;
+
+  li + li {
+    margin-top: 0.65rem;
+  }
+}
+
+.list {
+  margin-block: 0.75rem 1rem;
+}
+
+.references {
+  overflow-wrap: anywhere;
+}
+
+.note,
+.closing {
+  margin-top: 1rem;
+}
+
+.note {
+  font-weight: 600;
+}
+
+.cta {
+  a {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+}

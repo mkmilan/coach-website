@@ -210,13 +210,13 @@
     "resourceInProgress": "Resurs je u izradi.",
     "items": [
       {
-        "title": "Trening na pragu: šta je i koje su najčešće greške",
+        "title": "Trening na laktatnom pragu za polumaraton i maraton",
         "points": [
-          "Kako da razumeš cilj treninga na pragu",
-          "Najčešće greške u intenzitetu i volumenu",
-          "Jednostavni primeri progresije koje možeš da kopiraš"
+          "Kako da prepoznaš kontrolisan intenzitet na laktatnom pragu bez laboratorije",
+          "Primeri treninga i rasporeda za 3 ili 4 dana nedeljno",
+          "Postepeno napredovanje i naučna istraživanja"
         ],
-        "href": "https://example.com/resource-threshold"
+        "href": "/resources/threshold-training"
       },
       {
         "title": "Easy trening: kako easy stvarno treba da izgleda",
@@ -359,5 +359,181 @@
     "error": "Došlo je do greške. Pokušaj ponovo.",
     "timeNote": "Traje oko 1 minut.",
     "reassurance": "Bez obaveze. Poziv služi samo da vidimo da li nam saradnja odgovara."
+  },
+  "thresholdGuide": {
+    "title": "Trening na laktatnom pragu za polumaraton i maraton",
+    "seoTitle": "Trening na laktatnom pragu za polumaraton i maraton",
+    "seoDescription": "Kako da prepoznaš intenzitet na laktatnom pragu, izabereš trening i uklopiš ga u 3 ili 4 dana trčanja nedeljno, uz praktične primere i naučna istraživanja.",
+    "intro": "Trčiš tri ili četiri puta nedeljno? Dobro kontrolisan trening na laktatnom pragu može da pomogne u razvoju održive brzine, a da ne ugrozi lagana trčanja i trening dužine. Evo kako da ga koristiš, kojim intenzitetom da trčiš i kada da usporiš.",
+    "takeawayTitle": "Najvažnije",
+    "takeaway": "Počni sa jednim kontrolisanim treningom na laktatnom pragu nedeljno (ili jednom u 7–10 dana ako se teško oporavljaš). Neka većina trčanja bude lagana, sačuvaj trening dužine i najpre povećavaj trajanje rada na laktatnom pragu, a ne brzinu. Ako si početnik, prvo izgradi kontinuitet laganog trčanja.",
+    "sections": [
+      {
+        "title": "1. Šta je trening na laktatnom pragu?",
+        "paragraphs": [
+          "Najčešće govorimo o dva laktatna praga. Prvi (LT1) označava prelaz sa nižeg intenziteta ka većem metaboličkom opterećenju. Drugi (LT2) je procena gornje granice održivog napora u domenu visokog, ali još uvek stabilnog opterećenja (heavy). LT2, maksimalno stabilno stanje laktata (MLSS) i kritična brzina jesu povezani pojmovi, ali nisu isto. Rezultat zavisi od metode testiranja [1].",
+          "U ovom vodiču trening na laktatnom pragu podrazumeva kontrolisano trčanje u blizini procenjenog drugog laktatnog praga, obično malo ispod njega. Laktat nije samo otpadni proizvod: organizam može da ga koristi kao gorivo. Cilj je da provedeš određeno vreme na zahtevnom, ali ponovljivom aerobnom intenzitetu, a ne da proizvedeš što više laktata.",
+          "Za polumaratonce i maratonce cilj je razvoj veće održive brzine. Tempo trke je zaseban parametar: maratonski tempo je uglavnom ispod drugog laktatnog praga, dok mu se kod bržih trkača tempo polumaratona može približiti. Tempo trke ne treba automatski koristiti kao tempo na laktatnom pragu."
+        ]
+      },
+      {
+        "title": "2. Kojim intenzitetom da trčiš?",
+        "paragraphs": [
+          "Koristi više pokazatelja. Bez laboratorijskog testiranja tempo na laktatnom pragu je procena, a ne precizno fiziološko merenje. Počni oprezno i prilagodi se uslovima."
+        ],
+        "items": [
+          {
+            "label": "Subjektivni osećaj napora (RPE):",
+            "body": "Oko 6–7 na skali od 0 do 10 tokom radnih intervala. Disanje je duboko i ujednačeno; možeš da izgovoriš kratke rečenice, ali je opušten razgovor težak. Na kraju bi trebalo da imaš osećaj da bi mogao da uradiš još jedno ponavljanje."
+          },
+          {
+            "label": "Tempo:",
+            "body": "Nedavni rezultat trke može da bude polazna tačka, ali ne i pravilo. Na primer, trkač koji je nedavno istrčao 10 km za 50 minuta (5:00/km) može prvo da proba 4 × 5 minuta tempom oko 5:15–5:25/km na ravnoj stazi. Prilagodi tempo opisanom osećaju napora; ovo je ilustrativan raspon, a ne potvrđen proračun tempa na laktatnom pragu."
+          },
+          {
+            "label": "Puls:",
+            "body": "Ako znaš puls na laktatnom pragu izmeren tokom individualnog testa, koristi ga uz tempo i RPE. Puls reaguje sa zakašnjenjem i može da raste zbog vrućine ili umora. Ne ubrzavaj samo da bi u prvim minutima dostigao određeni broj."
+          },
+          {
+            "label": "Testiranje laktata:",
+            "body": "Individualni test može da poboljša procenu. Fiksna vrednost, kao što je 4 mmol/L ili fiksni procenat maksimalnog pulsa, ne određuje drugi laktatni prag kod svakog trkača [1]."
+          }
+        ]
+      },
+      {
+        "title": "3. Tri treninga koja možeš da probaš",
+        "paragraphs": [
+          "Pre svakog treninga trči lagano 10–15 minuta, a posle intervala još 10 minuta. Između intervala trči lagano. Izaberi jedan trening u skladu sa iskustvom."
+        ],
+        "items": [
+          {
+            "label": "Za početak — 4 × 5 minuta:",
+            "body": "20 minuta kontrolisanog rada, uz 2 minuta laganog trčanja između ponavljanja."
+          },
+          {
+            "label": "Napredovanje — 3 × 8 minuta:",
+            "body": "24 minuta rada, uz 2 minuta laganog trčanja između ponavljanja."
+          },
+          {
+            "label": "Za iskusnije — 2 × 15 minuta:",
+            "body": "30 minuta rada, uz 3 minuta laganog trčanja između ponavljanja. Izaberi ovaj trening kada kraće treninge možeš da ponoviš bez teškoća."
+          }
+        ]
+      },
+      {
+        "title": "4. Kako uklopiti trening na laktatnom pragu u tri ili četiri dana trčanja",
+        "paragraphs": [
+          "Ovo su primeri nedelja za trkače koji već dobro podnose navedena trajanja laganog trčanja. Nisu kompletni planovi za trku niti nedelje najvećeg opterećenja pred maraton. Trajanje obuhvata zagrevanje, pauze i rastrčavanje gde je primenljivo. Prilagodi raspored obavezama, uz lagane dane ili odmor između zahtevnih trčanja."
+        ],
+        "groups": [
+          {
+            "title": "Tri dana — primer pripreme za polumaraton",
+            "items": [
+              {
+                "label": "Utorak:",
+                "body": "Trening na laktatnom pragu: 15 min lagano + 4 × 5 min uz 2 min laganog trčanja između + 10 min lagano (ukupno 51 min)."
+              },
+              {
+                "label": "Četvrtak:",
+                "body": "35–45 min laganog trčanja uz mogućnost razgovora."
+              },
+              {
+                "label": "Nedelja:",
+                "body": "70–90 min laganog treninga dužine, ako si već navikao na to trajanje."
+              }
+            ],
+            "note": "Ukupno: 156–186 min, od toga 20 min rada na laktatnom pragu (oko 11–13% vremena trčanja)."
+          },
+          {
+            "title": "Četiri dana — primer pripreme za maraton",
+            "items": [
+              {
+                "label": "Utorak:",
+                "body": "Trening na laktatnom pragu: 15 min lagano + 3 × 8 min uz 2 min laganog trčanja između + 10 min lagano (ukupno 53 min)."
+              },
+              {
+                "label": "Četvrtak:",
+                "body": "40 min lagano."
+              },
+              {
+                "label": "Petak:",
+                "body": "25–35 min lagano."
+              },
+              {
+                "label": "Nedelja:",
+                "body": "90–120 min laganog treninga dužine, samo ako već dobro podnosiš to trajanje."
+              }
+            ],
+            "note": "Ukupno: 208–248 min, od toga 24 min rada na laktatnom pragu (oko 10–12% vremena trčanja)."
+          }
+        ],
+        "closing": "Oba rasporeda mogu da se prilagode i polumaratonu i maratonu. Priprema za maraton zahteva i postepen razvoj izdržljivosti na dužinama, vežbanje tempa trke i unosa energije. Ako trening dužine sadrži značajan deo u tempu trke ili je posebno zahtevan, skrati, zameni ili preskoči trening na laktatnom pragu te nedelje umesto da gomilaš teške dane."
+      },
+      {
+        "title": "5. Napreduj bez preterivanja",
+        "paragraphs": [
+          "Trči uz subjektivni napor od 6 do 7 na skali od 0 do 10, a između ponavljanja džogiraj 2 minuta. Izaberi petominutne intervale ako ti češće pauze pomažu da održiš ravnomeran tempo. Počni sa 4 × 5 minuta (ukupno 20 minuta rada). Dodaj po jedno ponavljanje: 5 × 5 (25), 6 × 5 (30), 7 × 5 (35) i, ako ti odgovara, 8 × 5 (40).",
+          "Ako ti napor ostaje ujednačen i tokom dužih intervala, zadrži četiri ponavljanja i postepeno ih produžavaj: 4 × 5 (20 minuta rada), 4 × 6 (24), 4 × 7 (28), 4 × 8 (32), 4 × 9 (36) i po želji 4 × 10 (40). Kraći trening može da ti bude dovoljan tokom cele pripreme.",
+          "Pređi na sledeći korak kada osećaš da bi mogao da istrčiš još jedno ponavljanje, oporavljaš se kao i obično i nedeljno opterećenje to dozvoljava. Ponovi isti trening ako već povećavaš trajanje dugog trčanja ili povećavaš nedeljnu kilometražu. Ako umor potraje ili ti lagano trčanje postane teško, izostavi jedno ponavljanje ili trči lagano.",
+          "Povećavaj samo jedan glavni izvor opterećenja odjednom: trajanje rada na laktatnom pragu, trajanje dužine ili ukupan obim trčanja. Proveri kako se osećaš sledećeg dana i da li je naredno lagano trčanje i dalje lagano. Primer je polazna trenerska preporuka, a ne protokol za koji je istraživanje dokazalo da je optimalan."
+        ]
+      },
+      {
+        "title": "6. Najčešće greške",
+        "items": [
+          {
+            "label": "Intervali kao trka:",
+            "body": "Ako tempo znatno opadne ili napor poraste ka 9–10/10, uspori ili završi ranije. Poslednji interval ne treba da bude test maksimalnog napora."
+          },
+          {
+            "label": "Svako trčanje je umereno teško:",
+            "body": "Tokom laganog trčanja treba da možeš da razgovaraš. Jedan zahtevan trening ne znači da i ostatak nedelje mora da bude zahtevan."
+          },
+          {
+            "label": "Kopiranje elitnih trkača:",
+            "body": "Dva treninga na laktatnom pragu u istom danu i veliki obim intervala nisu razumna polazna tačka za većinu trkača koji treniraju tri ili četiri dana nedeljno."
+          },
+          {
+            "label": "Zanemarivanje oporavka:",
+            "body": "Kada manjak sna, stres na poslu, vrućina ili bolovi u mišićima učine planirani tempo neuobičajeno teškim, smanji intenzitet ili pređi na lagano trčanje. Prekini ako bol menja način trčanja ili ako se jave bol u grudima, vrtoglavica ili neuobičajeno otežano disanje; potraži savet lekara po potrebi."
+          }
+        ]
+      },
+      {
+        "title": "7. Šta nam istraživanja zaista govore",
+        "paragraphs": [
+          "Naučni dokazi podržavaju ravnotežu između zahtevnog rada i trčanja nižeg intenziteta, ali ne određuju jednu univerzalnu nedeljnu dozu treninga na laktatnom pragu. U manjem randomizovanom istraživanju kod rekreativaca, i polarizovani pristup i pristup sa više rada između dva ventilatorna praga poboljšali su rezultat na 10 km; ukupna razlika između grupa nije bila statistički značajna [2].",
+          "Mrežna metaanaliza iz 2025. godine, koja obuhvata 13 istraživanja, nije pokazala jasnu ukupnu prednost polarizovanog nad piramidalnim treningom za VO₂max ili rezultat na testu na vreme. Reakcija može da zavisi od nivoa treniranosti [3]. U opservacionom istraživanju iz 2026. godine, na 48 rekreativnih polumaratonaca i maratonaca, većina treninga bila je niskog intenziteta, a obim rada umerenog intenziteta bio je povezan sa rezultatom. To ne dokazuje da povećanje tog obima uzrokuje bolji rezultat [4].",
+          "Moja praktična preporuka je zato da većina trčanja bude lagana, da se podnošljiva količina rada na laktatnom pragu dodaje kada je trkač oporavljen i da se plan prilagođava individualnoj reakciji. Primeri treninga, tempa i progresije u vodiču su trenerska primena dokaza, a ne recept sa garantovanim rezultatom."
+        ]
+      }
+    ],
+    "referencesTitle": "Naučna literatura",
+    "references": [
+      {
+        "label": "Jamnick et al. (2020). An Examination and Critique of Current Methods to Determine Exercise Intensity.",
+        "journal": "Sports Medicine, 50, 1729–1756. DOI: 10.1007/s40279-020-01322-8.",
+        "url": "https://doi.org/10.1007/s40279-020-01322-8"
+      },
+      {
+        "label": "Muñoz et al. (2014). Does polarized training improve performance in recreational runners?",
+        "journal": "International Journal of Sports Physiology and Performance, 9, 265–272. DOI: 10.1123/ijspp.2012-0350.",
+        "url": "https://doi.org/10.1123/ijspp.2012-0350"
+      },
+      {
+        "label": "Rosenblat et al. (2025). Which Training Intensity Distribution Intervention will Produce the Greatest Improvements in Maximal Oxygen Uptake and Time-Trial Performance in Endurance Athletes? A Systematic Review and Network Meta-analysis of Individual Participant Data.",
+        "journal": "Sports Medicine, 55, 655–673. DOI: 10.1007/s40279-024-02149-3.",
+        "url": "https://doi.org/10.1007/s40279-024-02149-3"
+      },
+      {
+        "label": "Bonato et al. (2026). Training Intensity Distribution, Load Management, and Performance in Recreational Long-Distance Runners.",
+        "journal": "International Journal of Sports Physiology and Performance, 21, 783–791. DOI: 10.1123/ijspp.2025-0348.",
+        "url": "https://doi.org/10.1123/ijspp.2025-0348"
+      }
+    ],
+    "ctaTitle": "Nisi siguran kako da uklopiš trening na laktatnom pragu u svoju nedelju?",
+    "ctaBody": "Ako se pripremaš za polumaraton ili maraton, možemo da razgovaramo o tvom trenutnom treningu, ciljevima i raspoloživim danima i da vidimo da li ti individualni trenerski rad odgovara. Uvodni razgovor od 30 minuta je besplatan i bez obaveze.",
+    "ctaLabel": "Zakaži besplatan uvodni razgovor",
+    "backLabel": "Nazad na besplatne resurse"
   }
 }
