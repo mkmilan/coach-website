@@ -105,16 +105,16 @@ export default function EnergyCalculator() {
         {thresholdError && <p className="threshold-error" role="status">{thresholdError}</p>}
       </section>
       <div className="charts">
-      <ChartCard title="Oxygen demand" icon="oxygen" color="var(--red)" number={round(data[state.oxygenUnit],state.oxygenUnit==='absolute'?2:1)} suffix={oxygenUnits[state.oxygenUnit]}
+      <ChartCard title="Oxygen demand" icon="oxygen" color="var(--accent-text)" number={round(data[state.oxygenUnit],state.oxygenUnit==='absolute'?2:1)} suffix={oxygenUnits[state.oxygenUnit]}
         secondary={oxygenDetail+(data.percent>100?'  ·  Above aerobic capacity':'')}
         axisUnit={oxygenUnits[state.oxygenUnit]} xLabel={labelX+' ('+unit+')'} legend={<><i className="dash"></i> VO₂max</>}
         tools={<select className="chart-select" aria-label="Oxygen chart unit" value={state.oxygenUnit} onChange={e=>setState(s=>({...s,oxygenUnit:e.target.value}))}><option value="relative">Relative</option><option value="absolute">Absolute</option><option value="percent">% VO₂max</option></select>}>
-        <Plot {...graphProps} measure={oxygenMeasure} unit={oxygenUnits[state.oxygenUnit]} color="#d93718" oxygenMax={oxygenMax}/>
+        <Plot {...graphProps} measure={oxygenMeasure} unit={oxygenUnits[state.oxygenUnit]} color="var(--accent)" oxygenMax={oxygenMax}/>
       </ChartCard>
       <ChartCard title="Energy expenditure" icon="bolt" color="var(--ink)" number={round(data.kcalHour)} suffix="kcal/h"
         secondary={round(data.kcalHour/60,1)+' kcal/min  ·  '+round(data.kcalHour/weight,1)+' kcal/kg/h'}
         axisUnit="kcal/h" xLabel={labelX+' ('+unit+')'} legend="Gross energy estimate">
-        <Plot {...graphProps} measure={energyMeasure} unit="kcal/h" color="#383634" />
+        <Plot {...graphProps} measure={energyMeasure} unit="kcal/h" color="var(--ink)" />
       </ChartCard></div>
       <section className="session panel"><div className="session-text"><span className="metric-name"><Icon name="clock"/><h2>Session total</h2></span>
        <p>{round(data.minutes,1).replace(/\.0$/,'')} min{run?' · '+round(data.minutes*intensity/60/(['paceMi','mph'].includes(p.unit)?MILE:1),2)+' '+(['paceMi','mph'].includes(p.unit)?'mi':'km'):''} · {view(intensity)} {unit}</p></div>

@@ -63,7 +63,7 @@ function mountActiveFuelPanel(root, initial) {
       const v=thresholdIntensity(sport,p,weight,p[key]);
       if(v>=lo&&v<=hi)s+=`<line class="marker-line" x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${B}"/><text x="${x(v)}" y="${i?17:10}" text-anchor="middle">${key.toUpperCase()}</text>`;
     }
-    const colors=['#d93718','#457872'];
+    const colors=['var(--accent-text)','var(--ink)'];
     values.forEach((key,i)=>{
       let d='',prev=false;
       for(const [v,a] of samples){if(a.available){d+=(prev?'L':'M')+x(v).toFixed(2)+' '+y(a[key]).toFixed(2)+' ';prev=true;}else prev=false;}
@@ -71,7 +71,7 @@ function mountActiveFuelPanel(root, initial) {
       if(c.mode==='lab')for(const pt of c.points||[]){const a=f(pt.x);if(a.available)s+=`<circle cx="${x(pt.x)}" cy="${y(a[key])}" r="3" stroke="${colors[i]}" stroke-width="1.4" fill="white"/>`;}
       if(selected.available)s+=`<circle cx="${x(p.intensity)}" cy="${y(selected[key])}" r="4" stroke="white" stroke-width="1.4" fill="${colors[i]}"/>`;
     });
-    s+=`<line x1="${x(p.intensity)}" x2="${x(p.intensity)}" y1="${T}" y2="${B}" stroke="#44403d" stroke-width="1" stroke-dasharray="2 3"/>`;
+    s+=`<line x1="${x(p.intensity)}" x2="${x(p.intensity)}" y1="${T}" y2="${B}" stroke="var(--muted)" stroke-width="1" stroke-dasharray="2 3"/>`;
     const n=W<410?3:5;
     for(let i=0;i<n;i++){const v=lo+i*(hi-lo)/(n-1);s+=`<text x="${x(v)}" y="${B+20}" text-anchor="${i===0?'start':i===n-1?'end':'middle'}">${formatIntensity(v,p.unit,weight)}</text>`;}
     s+=`<text x="${R}" y="${H-3}" text-anchor="end">${(sport==='run'?RUN_UNITS:BIKE_UNITS)[p.unit]}</text></svg>`;
