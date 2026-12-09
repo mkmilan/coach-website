@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ENERGY_CALCULATOR_URL } from "@/energy-lab/route";
 import {
   FaArrowRight,
   FaBicycle,
@@ -49,6 +50,9 @@ export default function HomePage({ params }) {
               </Link>
               <Link className="btn btn--secondary new-hero__secondary" href={`/${locale}#intake`}>
                 {dict.home.heroSecondaryCta}
+              </Link>
+              <Link className="btn btn--secondary new-hero__secondary" href={ENERGY_CALCULATOR_URL} hrefLang="en">
+                {locale === "sr" ? "Kalkulator potrošnje energije (ENG)" : "Open Energy Calculator"}
               </Link>
             </div>
             <div className="new-hero__trust" aria-label={dict.home.heroTrustLabel}>

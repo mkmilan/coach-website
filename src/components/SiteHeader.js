@@ -4,8 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { localeHref } from "@/i18n/t";
+import { ENERGY_CALCULATOR_URL } from "@/energy-lab/route";
 
 function swapLocale(pathname, currentLocale, targetLocale) {
+  if (pathname === ENERGY_CALCULATOR_URL && targetLocale === "sr") return "/sr";
   if (!pathname) return `/${targetLocale}`;
   const prefix = `/${currentLocale}`;
   if (pathname.startsWith(prefix)) return pathname.replace(prefix, `/${targetLocale}`);
