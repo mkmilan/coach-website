@@ -10,7 +10,8 @@ function formatDate(locale) {
   }).format(date);
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const locale = params.locale === "sr" ? "sr" : "en";
   const content = seoContent[locale].privacy;
 
@@ -22,7 +23,8 @@ export function generateMetadata({ params }) {
   });
 }
 
-export default function PrivacyPage({ params }) {
+export default async function PrivacyPage({ params }) {
+  params = await params;
   const { locale } = params;
   const dict = getDictionary(locale);
 

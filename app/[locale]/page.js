@@ -18,7 +18,8 @@ import { buildPageMetadata, seoContent } from "@/seo/metadata";
 const BENEFIT_ICONS = [FaSliders, FaCalendarDays, FaChartSimple, FaPeopleGroup];
 const PROCESS_ICONS = [FaClipboardList, FaCalendarDays, FaPersonRunning, FaChartSimple];
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const locale = params.locale === "sr" ? "sr" : "en";
   const content = seoContent[locale].home;
 
@@ -30,7 +31,8 @@ export function generateMetadata({ params }) {
   });
 }
 
-export default function HomePage({ params }) {
+export default async function HomePage({ params }) {
+  params = await params;
   const { locale } = params;
   const dict = getDictionary(locale);
 

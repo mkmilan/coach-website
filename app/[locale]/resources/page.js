@@ -3,7 +3,8 @@ import { getDictionary } from "@/i18n/t";
 import { buildPageMetadata, seoContent } from "@/seo/metadata";
 import ResourceLink from "@/components/ResourceLink";
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const locale = params.locale === "sr" ? "sr" : "en";
   const content = seoContent[locale].resources;
 
@@ -15,7 +16,8 @@ export function generateMetadata({ params }) {
   });
 }
 
-export default function ResourcesPage({ params }) {
+export default async function ResourcesPage({ params }) {
+  params = await params;
   const locale = params.locale === "sr" ? "sr" : "en";
   const dict = getDictionary(locale);
 

@@ -2,7 +2,8 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { getDictionary } from "@/i18n/t";
 
-export default function LocaleLayout({ children, params }) {
+export default async function LocaleLayout({ children, params }) {
+  params = await params;
   const dict = getDictionary(params.locale);
 
   return (

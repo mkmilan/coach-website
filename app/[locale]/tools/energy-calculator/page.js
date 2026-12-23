@@ -6,7 +6,8 @@ import { buildPageMetadata } from "@/seo/metadata";
 import "@/energy-lab/calculator.scss";
 import "@/energy-lab/fuel.scss";
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   if (params.locale !== "en") return {};
   const metadata = buildPageMetadata({
     locale: "en",
@@ -19,7 +20,8 @@ export function generateMetadata({ params }) {
   return { ...metadata, alternates: { canonical: metadata.alternates.canonical } };
 }
 
-export default function EnergyCalculatorPage({ params }) {
+export default async function EnergyCalculatorPage({ params }) {
+  params = await params;
   if (params.locale === "sr") redirect(ENERGY_CALCULATOR_URL);
   if (params.locale !== "en") notFound();
 

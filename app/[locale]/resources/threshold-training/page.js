@@ -6,7 +6,8 @@ import styles from "./threshold.module.scss";
 const GUIDE_PATH = "/resources/threshold-training";
 const CALENDLY_URL = "https://calendly.com/milanendurancelab/30min";
 
-export function generateMetadata({ params }) {
+export async function generateMetadata({ params }) {
+  params = await params;
   const locale = params.locale === "sr" ? "sr" : "en";
   const guide = getDictionary(locale).thresholdGuide;
   const metadata = buildPageMetadata({
@@ -32,7 +33,8 @@ function GuideList({ items }) {
   );
 }
 
-export default function ThresholdGuidePage({ params }) {
+export default async function ThresholdGuidePage({ params }) {
+  params = await params;
   const locale = params.locale === "sr" ? "sr" : "en";
   const dict = getDictionary(locale);
   const guide = dict.thresholdGuide;
